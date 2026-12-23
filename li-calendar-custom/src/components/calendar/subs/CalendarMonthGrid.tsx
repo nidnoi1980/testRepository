@@ -18,7 +18,7 @@ export interface CalendarMonthGridProps {
   cellModels: CalendarCellViewModel[];
   /** 是否在每一行左侧显示周数 */
   showWeekNumbers: boolean;
-  /** 包含 1 月 1 日的第一周从 0 还是 1 开始编号 */
+  /** ISO 标准或传统 W0/W1 周数规则 */
   firstWeekNumber: CalendarWeekNumberStart;
   /** 用户点击某一格时回传该格公历日期 */
   onSelectDate: (date: Dayjs) => void;
@@ -34,7 +34,9 @@ function CalendarMonthGrid(): ReactElement {
     const firstCell = cellModels[rowIndex * 7];
     return firstCell
       ? getCalendarRowWeekNumber(firstCell.date, firstWeekNumber)
-      : firstWeekNumber;
+      : firstWeekNumber === 'iso'
+        ? 1
+        : firstWeekNumber;
   });
 
   return (

@@ -17,7 +17,7 @@ const systemConfigDefaults = {
 
 const calendarFooterVisibleDefaults = {
   calendarWeekNumberVisible: true,
-  calendarWeekNumberStart: 1,
+  calendarWeekNumberMode: 'iso',
   calendarFooterVisible: true,
   footerFestivalVisible: true,
   footerYiJiVisible: false,

@@ -103,7 +103,7 @@ export function useCalendarViewModel({
   const { data: config, sync: syncConfig } = useConfigSync();
   const {
     calendarWeekNumberVisible,
-    calendarWeekNumberStart,
+    calendarWeekNumberMode,
     calendarFooterVisible,
     footerFestivalVisible,
     footerYiJiVisible,
@@ -330,7 +330,7 @@ export function useCalendarViewModel({
     styles,
     cellModels,
     showWeekNumbers: calendarWeekNumberVisible,
-    firstWeekNumber: calendarWeekNumberStart,
+    firstWeekNumber: calendarWeekNumberMode,
     onSelectDate: handleSelectDate,
   };
 

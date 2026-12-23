@@ -45,8 +45,8 @@ export interface SystemConfig {
 export interface CalendarFooterVisible {
   /** 在月历左侧显示每一行的年度周数 */
   calendarWeekNumberVisible: boolean;
-  /** 包含 1 月 1 日的第一周显示为 W0 或 W1 */
-  calendarWeekNumberStart: CalendarWeekNumberStart;
+  /** 默认采用 ISO 周数，也可选择传统 W0/W1 */
+  calendarWeekNumberMode: CalendarWeekNumberStart;
   /** 显示底部信息区域 */
   calendarFooterVisible: boolean;
   /** 显示节日信息 */

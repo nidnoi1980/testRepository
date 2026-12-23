@@ -19,9 +19,10 @@ const CalendarForm: React.FC = () => {
         <Switch />
       </Form.Item>
       {config.calendarWeekNumberVisible && (
-        <Form.Item name="calendarWeekNumberStart" label="1月1日所在周">
-          <Segmented
+        <Form.Item name="calendarWeekNumberMode" label="周数规则">
+          <Segmented<'iso' | 0 | 1>
             options={[
+              { label: 'ISO标准', value: 'iso' },
               { label: '第0周', value: 0 },
               { label: '第1周', value: 1 },
             ]}
